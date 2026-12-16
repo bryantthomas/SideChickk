@@ -1,95 +1,231 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-	<!-- 
-		Final Project CMIS 410
-		Author: Bryant Thomas
-		Date: 12/10/2026
-		
-		These web pages are for educational purposes only, all content should be considered fictional. 
-	
-	-->
+<head>
 
-<meta http-equiv = "Content-Type" content = "text/html; charset=utf-8" />
-<title>Side Chick</title>
-   <link href="styles.css" rel="stylesheet" />
+    <!--
+        Final Project CMIS 410
+        Author: Bryant Thomas
+        Date: 12/10/2026
 
+        These web pages are for educational purposes only.
+        All content should be considered fictional.
+    -->
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Side Chick | Chicken Done Right</title>
+
+    <link href="styles.css" rel="stylesheet">
 
 </head>
 
 <body>
 
-<div id = "container"> 
+<div id="container">
 
-<header> 
+    <!-- HEADER -->
+    <header>
 
-<a href="index.html"><img src="images/SideChickLogo.png" alt="Side Chick Logo"/></a>
+        <a href="index.html">
+            <img src="images/SideChickLogo.png"
+                 alt="Side Chick Logo"
+                 class="logo">
+        </a>
 
-</header> 
+        <p class="tagline">Your Sunday Chicken Destination</p>
 
-<div id = "wrapper">
-		 
-<nav> 
-	<ul>
-	  <li><a href = "index.html">Home</a></li>
-	  <li><a href = "Menu.html">Menu</a></li>
-	  <li><a href = "artist.html">Our Vision</a></li>
-	  <li><a href = "events.html">Careers</a></li>
-	</ul>
-</nav> 
-	 
-<article id = "main"> 
+    </header>
 
 
-	<p> 
-<a href="index.html"><img src="images/SeasonalMenu.png" alt="Seasonal Menu"/></a>
+    <!-- NAVIGATION -->
+    <nav>
 
-</p>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Menu.html">Menu</a></li>
+            <li><a href="artist.html">Our Vision</a></li>
+            <li><a href="events.html">Careers</a></li>
+        </ul>
 
-<h2>Why Us?</h2>
-	<p>Side Chick is the perfect place for great food, good service, and a fun experience. We serve tasty chicken, sides, shakes, and more, all while being open **24 hours on Sundays**. Come hungry and leave happy—because sometimes your Side Chick has better food than your main chick!</p>
-
-<h3></h3>
-	<p></p>
-
-</article> <!-- end main -->
-
-<aside> 
-
-<h1 style="color: red; text-align: center;">
-    We are <strong>ONLY</strong> open on Sundays! <strong>ALL 24 HOURS!</strong>
-</h1>	
-
-<figure>
-  <img src = "images/WorkerImage.png" alt = "A Side Chick Employee"  />
-
-<h2 style="text-align: center; color: #E63946;">
-
-    <strong><u>Our Mission</u></strong>
-</h2>
+    </nav>
 
 
+    <!-- HERO SECTION -->
+    <section class="hero">
 
-At Side Chick, we serve food so good you’ll forget about your main chick. Great food, great service, and open **24 hours every Sunday!**
+        <div class="hero-text">
 
-</h2>
-</figure>
+            <h1>Welcome to Side Chick!</h1>
 
-</aside>   
+            <h2>
+                Great Chicken. Great Flavor. Every Sunday.
+            </h2>
 
-<footer> 
+            <p>
+                We are ONLY open on Sundays — but we're open
+                <strong>24 HOURS!</strong>
+            </p>
 
-	<p>Side Chick<br />
-	600 Hoyt Street &bull; Peru, Nebraska<br />
-	<a href = "https://facebook.com" target="_blank">Facebook</a> |
-	<a href = "https://www.google.com/maps/place/600+Hoyt+St,+Peru,+NE+68421/@40.475025,-95.7365885,17z/data=!3m1!4b1!4m6!3m5!1s0x8795aaa175379b65:0xaf7526e99d4a03ab!8m2!3d40.475025!4d-95.7340136!16s%2Fg%2F11bw3xyl4l?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D">Directions</a> |
-	<a href = "tel:402-555-1234"">Telephone</a> |
-	<a href = "mailto:sidechick@example.com">Email Us</a></p>
+            <a href="Menu.html" class="button">
+                View Our Menu
+            </a>
 
-</footer>  
+        </div>
 
-</div> <!-- end wrapper --> 
-</div> <!-- end container -->
+    </section>
 
-</body>
-</html>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <section class="intro">
+
+            <h2>Why Choose Side Chick?</h2>
+
+            <p>
+                Side Chick is the perfect place for great food,
+                good service, and a fun experience. We serve tasty
+                chicken, sides, shakes, and more. Whether you're
+                grabbing a quick meal or hanging out with friends,
+                we've got something for you.
+            </p>
+
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="features">
+
+            <div class="feature-card">
+
+                <h3>🍗 Great Chicken</h3>
+
+                <p>
+                    Fresh, flavorful chicken made to satisfy your cravings.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <h3>🕐 24 Hours</h3>
+
+                <p>
+                    We're open all day and all night every Sunday.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <h3>🔥 Seasonal Specials</h3>
+
+                <p>
+                    Try limited-time menu items throughout the year.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SEASONAL MENU -->
+        <section class="seasonal">
+
+            <h2>Check Out Our Seasonal Menu</h2>
+
+            <a href="Menu.html">
+
+                <img src="images/SeasonalMenu.png"
+                     alt="Side Chick Seasonal Menu"
+                     class="menu-image">
+
+            </a>
+
+            <p>
+                Click the menu to see what we're serving this season!
+            </p>
+
+        </section>
+
+
+        <!-- MISSION -->
+        <section class="mission">
+
+            <div class="mission-image">
+
+                <img src="images/WorkerImage.png"
+                     alt="Side Chick Employee">
+
+            </div>
+
+
+            <div class="mission-text">
+
+                <h2>Our Mission</h2>
+
+                <p>
+                    At Side Chick, we serve food so good you'll forget
+                    about your main chick. Our goal is simple:
+                    great food, great service, and a great experience.
+                </p>
+
+                <p>
+                    We're here every Sunday, all 24 hours, ready to
+                    make your Sunday better.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+        <section class="cta">
+
+            <h2>Make Your Sunday Count!</h2>
+
+            <p>
+                Hungry? Come see what Side Chick is all about.
+            </p>
+
+            <a href="Menu.html" class="button">
+                See the Menu
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>Side Chick</h3>
+
+        <p>
+            600 Hoyt Street • Peru, Nebraska
+        </p>
+
+        <p>
+
+            <a href="https://facebook.com" target="_blank">
+                Facebook
+            </a>
+
+            |
+
+            <a href="https://www.google.com/maps/place/600+Hoyt+St,+Peru,+NE+68421"
+               target="_blank">
+                Directions
+            </a>
+
+            |
+
+            <a href="tel:402-555-1234">
+                Telephone
+           
